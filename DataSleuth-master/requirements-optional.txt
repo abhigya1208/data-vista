@@ -1,0 +1,3 @@
+# Optional extensions; install only after the core application works.
+xgboost>=2.0
+shap>=0.45

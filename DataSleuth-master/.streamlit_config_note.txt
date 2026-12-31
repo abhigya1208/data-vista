@@ -1,0 +1,3 @@
+Optional Streamlit configuration:
+Create a folder named .streamlit and place config.toml inside it if you want custom theme settings.
+Do not put secrets in the repository.
